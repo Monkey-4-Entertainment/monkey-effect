@@ -1,0 +1,31 @@
+{
+  "version": "1.4.12",
+  "package": {
+    "sha256": "919aa496cd8bd6447634f95dafd3871d12dfb719756ebb1d3229eb068ada9454",
+    "bytes": 938766779
+  },
+  "setup": {
+    "sha256": "5cd660b58b9527c5db0809f1998112898579662d4dba8fedbcafd2b3f9b34595",
+    "bytes": 675809474
+  },
+  "upgrade": {
+    "to": "1.4.12",
+    "updateButtonPassed": true,
+    "singleInstance": true,
+    "userDataPreserved": true,
+    "originalProcessExited": true,
+    "installedHelperExited": true,
+    "userFilesCompared": 5,
+    "sameInstallPath": true,
+    "from": "1.4.11",
+    "loginReopenedVisible": true,
+    "versionDisplayed": true,
+    "verifiedAt": "2026-11-30T17:00:13.6696732Z"
+  },
+  "offlineModelParts": 9,
+  "regionalSpeechVerified": [
+    "isan",
+    "northern",
+    "southern"
+  ]
+}

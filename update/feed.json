@@ -1,9 +1,9 @@
 {
-  "version": "1.4.11",
-  "notes": "ตรวจจุดเริ่มก่อนบันทึกกฎวิดีโอและข้ามคลิปเสียไปเล่นคลิปถัดไปอัตโนมัติ · เสียงสิริฟรีโหมดชาย หญิง และสุ่มมีโทนต่างกันเมื่อใช้เสียงสำรอง และแถบ HTTP 403 หายเมื่อเกมเดิมกลับมารับคำสั่ง พร้อมแยกป้ายคิว /livemsg พอร์ต 12922 และแสดงชื่อตัวเลือกวิดีโอให้อ่านง่าย",
-  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.11/Monkeyeffect-1.4.11-update.zip",
-  "sha256": "630e1424e2f60afb15f15eb046a4f3ac7c6415e519961c41c766369543de91b6",
+  "version": "1.4.12",
+  "notes": "รวมเสียงมะขามเหนือ อีสาน ใต้ พร้อมตัวแปลในเครื่อง เตรียมโมเดลครั้งเดียวจากหน้าอ่านเสียง AI หรือใช้ชุดติดตั้งออฟไลน์",
+  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.12/Monkeyeffect-1.4.12-update.zip",
+  "sha256": "919aa496cd8bd6447634f95dafd3871d12dfb719756ebb1d3229eb068ada9454",
   "mandatory": false,
-  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.11/Monkeyeffect-Setup-1.4.11.exe",
+  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.12/Monkeyeffect-Setup-1.4.12.exe",
   "repo": "https://github.com/Monkey-4-Entertainment/monkey-effect"
 }
