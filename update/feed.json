@@ -1,9 +1,9 @@
 {
-  "version": "1.4.12",
-  "notes": "รวมเสียงมะขามเหนือ อีสาน ใต้ พร้อมตัวแปลในเครื่อง เตรียมโมเดลครั้งเดียวจากหน้าอ่านเสียง AI หรือใช้ชุดติดตั้งออฟไลน์",
-  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.12/Monkeyeffect-1.4.12-update.zip",
-  "sha256": "919aa496cd8bd6447634f95dafd3871d12dfb719756ebb1d3229eb068ada9454",
+  "version": "1.4.13",
+  "notes": "เพิ่มวิดเจ็ตหนังสติ๊กพิชิตป้อมและต้นคริสต์มาสของขวัญ ของขวัญยิงเข้าเกมตามราคา ต้นคริสต์มาสประดับรูปของขวัญเรืองแสง ทั้งสองวิดเจ็ตมีปุ่มทดสอบและลิงก์ OBS แยก",
+  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.13/Monkeyeffect-1.4.13-update.zip",
+  "sha256": "29b78c4479b19222a963c4e91fd33927a1d00671bd89c0ae696b292c8ce515f3",
   "mandatory": false,
-  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.12/Monkeyeffect-Setup-1.4.12.exe",
+  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.13/Monkeyeffect-Setup-1.4.13.exe",
   "repo": "https://github.com/Monkey-4-Entertainment/monkey-effect"
 }

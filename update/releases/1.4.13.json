@@ -1,0 +1,29 @@
+{
+  "version": "1.4.13",
+  "package": {
+    "sha256": "29b78c4479b19222a963c4e91fd33927a1d00671bd89c0ae696b292c8ce515f3",
+    "bytes": 936661873
+  },
+  "setup": {
+    "sha256": "840a4f008af2083f1a118b784dfa51e22eef051638cf40fa8416d104f32b8bfe",
+    "bytes": 678692823
+  },
+  "upgrade": {
+    "from": "1.4.12",
+    "to": "1.4.13",
+    "updateButtonPassed": true,
+    "singleInstance": true,
+    "userDataPreserved": true,
+    "originalProcessExited": true,
+    "installedHelperExited": true,
+    "sameInstallPath": true,
+    "loginReopenedVisible": true,
+    "versionDisplayed": true,
+    "verifiedAt": "2026-12-01T18:07:18.9246765Z"
+  },
+  "offlineModelParts": 9,
+  "widgets": [
+    "slingshot",
+    "christmas-tree"
+  ]
+}
