@@ -1,9 +1,9 @@
 {
-  "version": "1.4.13",
-  "notes": "เพิ่มวิดเจ็ตหนังสติ๊กพิชิตป้อมและต้นคริสต์มาสของขวัญ ของขวัญยิงเข้าเกมตามราคา ต้นคริสต์มาสประดับรูปของขวัญเรืองแสง ทั้งสองวิดเจ็ตมีปุ่มทดสอบและลิงก์ OBS แยก",
-  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.13/Monkeyeffect-1.4.13-update.zip",
-  "sha256": "29b78c4479b19222a963c4e91fd33927a1d00671bd89c0ae696b292c8ce515f3",
+  "version": "1.4.14",
+  "notes": "แก้การเชื่อมต่อ TikTok LIVE โดยลองใหม่อัตโนมัติเมื่อ WebSocket เริ่มเชื่อมต่อไม่สำเร็จ และแสดงข้อความภาษาไทยพร้อมบันทึกรายละเอียดข้อผิดพลาด",
+  "zipUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.14/Monkeyeffect-1.4.14-update.zip",
+  "sha256": "237152ee6574f41fd719150bc769430fd3f6302c8e58a5fddef457066ba688cd",
   "mandatory": false,
-  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.13/Monkeyeffect-Setup-1.4.13.exe",
+  "setupUrl": "https://github.com/Monkey-4-Entertainment/monkey-effect/releases/download/v1.4.14/Monkeyeffect-Setup-1.4.14.exe",
   "repo": "https://github.com/Monkey-4-Entertainment/monkey-effect"
 }
